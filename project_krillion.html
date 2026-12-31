@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krillion in Minecraft</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+        .project-page {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+
+        .project-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .project-header h1 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            background: linear-gradient(to right, #5036cf, #1d2a7f);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .project-image {
+            width: 100%;
+            max-width: 700px;
+            border-radius: 12px;
+            margin: 0 auto 30px;
+            display: block;
+        }
+
+        .project-description {
+            color: #aaa;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .project-link {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(to right, #5036cf, #1d2a7f);
+            color: #fff;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(41, 7, 164, 0.4);
+            transition: 0.3s;
+        }
+
+        .project-link:hover {
+            opacity: 0.85;
+        }
+
+        .social-buttons {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .social-buttons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            width: 280px;
+            padding: 15px 20px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #fff;
+            text-decoration: none;
+            background: #2a2a2a;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .social-buttons a:hover {
+            color: transparent;
+            background: linear-gradient(to right, #5036cf, #1d2a7f);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .social-buttons img {
+            width: 28px;
+            height: 28px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="logo"><span>🔷 TrayePlays</span></div>
+        <div class="nav">
+            <a href="index.html#">🏠 Home</a>
+            <a href="index.html#projects">📦 Projects</a>
+            <a href="contact.html">📬 Contact</a>
+        </div>
+    </div>
+
+    <div class="project-page">
+        <div class="project-header">
+            <h1>Krillion in Minecraft</h1>
+        </div>
+        <img src="images/krillion_full.png" alt="Krillion in Minecraft" class="project-image" />
+        <div class="project-description">
+            I recreated the popular daily game <strong><a href="https://krillion.io" target="_blank">krillion.io</a></strong> inside Minecraft Bedrock using its DDUI interface.<br><br>
+            The premise is that you have 7 prompts and your goal is to say the rarest answer possible. Rarer answers score more points.
+            This game uses the actual krillion.io site's prompts and answers so it stays daily. Stats are also tracked for each game you
+            play as well as attempts and your final score.
+        </div>
+
+        <div style="text-align: center; margin-bottom: 20px;align-items: center;">
+            <a href="https://www.curseforge.com/minecraft-bedrock/addons/krillion" target="_blank" class="project-link">🔗 View on CurseForge</a>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="index.html" class="project-link">⬅ Go Back</a>
+        </div>
+    </div>
+</body>
+
+</html>

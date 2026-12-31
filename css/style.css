@@ -52,6 +52,7 @@ body {
 .nav a:hover {
     color: transparent;
     background: linear-gradient(to right, #5036cf, #1d2a7f);
+    background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -140,6 +141,7 @@ body {
 .social-buttons a:hover {
     color: transparent;
     background: linear-gradient(to right, #5036cf, #1d2a7f);
+    background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
